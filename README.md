@@ -14,3 +14,4 @@
 
 ### Задания
 - **Task4**: клиническая аннотация вариантов (VEP, ClinVar, gnomAD): см. [Task4/task.md](Task4/task.md)
+- **Task5**: предсказание структуры белка (ESMFold, RoseTTAFold2) и сравнение моделей в TM-align ([отчёт](Task5/task.md)).
