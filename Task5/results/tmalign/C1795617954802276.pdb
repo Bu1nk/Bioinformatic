@@ -1,0 +1,609 @@
+load inline
+select *A
+wireframe .45
+select *B
+wireframe .20
+select all
+color white
+select    3:A,   3:B
+color red
+select    4:A,   4:B
+color red
+select    5:A,   5:B
+color red
+select    6:A,   6:B
+color red
+select    7:A,   7:B
+color red
+select    8:A,   8:B
+color red
+select    9:A,   9:B
+color red
+select   10:A,  10:B
+color red
+select   11:A,  11:B
+color red
+select   12:A,  12:B
+color red
+select   13:A,  13:B
+color red
+select   14:A,  14:B
+color red
+select   15:A,  15:B
+color red
+select   16:A,  16:B
+color red
+select   17:A,  17:B
+color red
+select   18:A,  18:B
+color red
+select   19:A,  19:B
+color red
+select   20:A,  20:B
+color red
+select   21:A,  21:B
+color red
+select   22:A,  22:B
+color red
+select   23:A,  23:B
+color red
+select   24:A,  24:B
+color red
+select   25:A,  25:B
+color red
+select   26:A,  26:B
+color red
+select   27:A,  27:B
+color red
+select   28:A,  28:B
+color red
+select   29:A,  29:B
+color red
+select   30:A,  30:B
+color red
+select   31:A,  31:B
+color red
+select   32:A,  32:B
+color red
+select   33:A,  33:B
+color red
+select   34:A,  34:B
+color red
+select   35:A,  35:B
+color red
+select   36:A,  36:B
+color red
+select   37:A,  37:B
+color red
+select   38:A,  38:B
+color red
+select   39:A,  39:B
+color red
+select   40:A,  40:B
+color red
+select   41:A,  41:B
+color red
+select   42:A,  42:B
+color red
+select   43:A,  43:B
+color red
+select   44:A,  44:B
+color red
+select   45:A,  45:B
+color red
+select   46:A,  46:B
+color red
+select   47:A,  47:B
+color red
+select   48:A,  48:B
+color red
+select   49:A,  49:B
+color red
+select   50:A,  50:B
+color red
+select   51:A,  51:B
+color red
+select   52:A,  52:B
+color red
+select   53:A,  53:B
+color red
+select   54:A,  54:B
+color red
+select   55:A,  55:B
+color red
+select   56:A,  56:B
+color red
+select   57:A,  57:B
+color red
+select   58:A,  58:B
+color red
+select   59:A,  59:B
+color red
+select   60:A,  60:B
+color red
+select   61:A,  61:B
+color red
+select   62:A,  62:B
+color red
+select   63:A,  63:B
+color red
+select   64:A,  64:B
+color red
+select   65:A,  65:B
+color red
+select   66:A,  66:B
+color red
+select   67:A,  67:B
+color red
+select   68:A,  68:B
+color red
+select   69:A,  69:B
+color red
+select   70:A,  70:B
+color red
+select   71:A,  71:B
+color red
+select   72:A,  72:B
+color red
+select   73:A,  73:B
+color red
+select   74:A,  74:B
+color red
+select   75:A,  75:B
+color red
+select   76:A,  76:B
+color red
+select   77:A,  77:B
+color red
+select   78:A,  78:B
+color red
+select   79:A,  79:B
+color red
+select   80:A,  80:B
+color red
+select   81:A,  81:B
+color red
+select   82:A,  82:B
+color red
+select   83:A,  83:B
+color red
+select   84:A,  84:B
+color red
+select   85:A,  85:B
+color red
+select   86:A,  86:B
+color red
+select   87:A,  87:B
+color red
+select   88:A,  88:B
+color red
+select   89:A,  89:B
+color red
+select   90:A,  90:B
+color red
+select   91:A,  91:B
+color red
+select   92:A,  92:B
+color red
+select   93:A,  93:B
+color red
+select   94:A,  94:B
+color red
+select   95:A,  95:B
+color red
+select   96:A,  96:B
+color red
+select   97:A,  97:B
+color red
+select   98:A,  98:B
+color red
+select   99:A,  99:B
+color red
+select  100:A, 100:B
+color red
+select all
+exit
+REMARK TM-align Version 20190822
+REMARK Chain 1:A179561795  Size= 100
+REMARK Chain 2:B179561795  Size= 100 (TM-score is normalized by  100, d0=  3.65)
+REMARK Aligned length= 100, RMSD=  1.33, TM-score=0.92801, ID=1.000
+ATOM      1  CA  MET A   1      -2.110  17.255  -6.562
+ATOM      2  CA  ALA A   2      -1.320  13.916  -4.954
+ATOM      3  CA  THR A   3       0.141  15.077  -1.643
+ATOM      4  CA  PHE A   4       3.351  13.188  -0.928
+ATOM      5  CA  VAL A   5       5.810  13.108   1.894
+ATOM      6  CA  GLU A   6       9.542  13.141   1.125
+ATOM      7  CA  LEU A   7      11.385  10.362   2.918
+ATOM      8  CA  SER A   8      14.965  10.599   4.169
+ATOM      9  CA  THR A   9      15.983   8.620   1.038
+ATOM     10  CA  LYS A  10      14.334  11.495  -0.912
+ATOM     11  CA  ALA A  11      11.640   9.068  -2.095
+ATOM     12  CA  LYS A  12       8.160  10.665  -2.478
+ATOM     13  CA  MET A  13       5.600   8.615  -0.747
+ATOM     14  CA  PRO A  14       1.968   9.416  -1.429
+ATOM     15  CA  ILE A  15       0.203  10.169   1.873
+ATOM     16  CA  VAL A  16      -2.771   8.143   1.059
+ATOM     17  CA  GLY A  17      -2.456   4.514   0.183
+ATOM     18  CA  LEU A  18      -4.594   1.376  -0.123
+ATOM     19  CA  GLY A  19      -4.083  -0.954   2.852
+ATOM     20  CA  THR A  20      -4.621  -4.647   2.064
+ATOM     21  CA  TRP A  21      -5.162  -5.764   5.660
+ATOM     22  CA  ARG A  22      -8.306  -7.920   6.303
+ATOM     23  CA  SER A  23      -9.338  -7.587   2.683
+ATOM     24  CA  LEU A  24     -11.800 -10.229   1.735
+ATOM     25  CA  LEU A  25      -9.803 -13.304   0.492
+ATOM     26  CA  GLY A  26      -9.543 -13.226  -3.246
+ATOM     27  CA  LYS A  27     -10.594  -9.642  -3.553
+ATOM     28  CA  VAL A  28      -7.297  -7.963  -2.987
+ATOM     29  CA  LYS A  29      -6.301  -8.334  -6.600
+ATOM     30  CA  GLU A  30      -9.386  -6.503  -7.789
+ATOM     31  CA  ALA A  31      -9.196  -3.864  -5.044
+ATOM     32  CA  VAL A  32      -5.641  -3.021  -6.033
+ATOM     33  CA  LYS A  33      -6.688  -2.709  -9.744
+ATOM     34  CA  VAL A  34      -9.530  -0.439  -8.828
+ATOM     35  CA  ALA A  35      -7.258   1.627  -6.655
+ATOM     36  CA  ILE A  36      -4.652   2.014  -9.413
+ATOM     37  CA  ASP A  37      -7.497   2.990 -11.757
+ATOM     38  CA  ALA A  38      -8.522   5.433  -9.177
+ATOM     39  CA  GLU A  39      -5.033   6.940  -9.254
+ATOM     40  CA  TYR A  40      -3.844   5.469  -5.984
+ATOM     41  CA  ARG A  41       0.004   5.074  -6.219
+ATOM     42  CA  HIS A  42       0.628   3.869  -2.662
+ATOM     43  CA  ILE A  43      -0.133   0.240  -1.832
+ATOM     44  CA  ASP A  44       0.370  -0.809   1.766
+ATOM     45  CA  CYS A  45       0.758  -4.600   2.346
+ATOM     46  CA  ALA A  46       2.459  -6.949   4.760
+ATOM     47  CA  TYR A  47       4.052 -10.358   4.685
+ATOM     48  CA  PHE A  48       1.629 -11.449   7.440
+ATOM     49  CA  TYR A  49      -1.484 -10.573   5.383
+ATOM     50  CA  GLU A  50      -0.759 -13.567   3.009
+ATOM     51  CA  ASN A  51      -2.242 -11.617   0.128
+ATOM     52  CA  GLN A  52       0.963 -10.059  -1.344
+ATOM     53  CA  HIS A  53       0.822 -12.418  -4.348
+ATOM     54  CA  GLU A  54      -2.601 -10.839  -5.301
+ATOM     55  CA  VAL A  55      -1.041  -7.334  -4.991
+ATOM     56  CA  GLY A  56       1.879  -8.446  -7.297
+ATOM     57  CA  GLU A  57      -0.484  -9.966  -9.852
+ATOM     58  CA  ALA A  58      -2.682  -6.845  -9.919
+ATOM     59  CA  ILE A  59       0.391  -4.562 -10.402
+ATOM     60  CA  GLN A  60       1.751  -6.778 -13.130
+ATOM     61  CA  GLU A  61      -1.523  -6.750 -14.983
+ATOM     62  CA  LYS A  62      -1.865  -2.991 -14.728
+ATOM     63  CA  ILE A  63       1.727  -2.519 -15.958
+ATOM     64  CA  GLN A  64       1.153  -4.860 -18.880
+ATOM     65  CA  GLU A  65      -1.996  -2.890 -19.677
+ATOM     66  CA  LYS A  66       0.219   0.327 -19.474
+ATOM     67  CA  ALA A  67      -2.166   1.820 -16.987
+ATOM     68  CA  VAL A  68       0.777   2.558 -14.744
+ATOM     69  CA  MET A  69       4.521   2.100 -14.629
+ATOM     70  CA  ARG A  70       6.313   0.384 -11.805
+ATOM     71  CA  GLU A  71       8.168   3.614 -10.896
+ATOM     72  CA  ASP A  72       4.770   5.358 -10.409
+ATOM     73  CA  LEU A  73       3.953   2.982  -7.559
+ATOM     74  CA  PHE A  74       5.084   3.138  -3.951
+ATOM     75  CA  ILE A  75       4.717  -0.357  -2.457
+ATOM     76  CA  VAL A  76       5.122  -0.981   1.266
+ATOM     77  CA  SER A  77       5.480  -4.390   2.738
+ATOM     78  CA  LYS A  78       5.958  -4.994   6.497
+ATOM     79  CA  VAL A  79       7.336  -7.826   8.392
+ATOM     80  CA  TRP A  80       5.463  -8.442  11.631
+ATOM     81  CA  PRO A  81       7.298  -8.682  15.051
+ATOM     82  CA  THR A  82       6.585 -12.390  15.354
+ATOM     83  CA  PHE A  83       9.069 -12.786  12.428
+ATOM     84  CA  PHE A  84      12.058 -10.929  13.855
+ATOM     85  CA  GLU A  85      13.968 -14.085  14.151
+ATOM     86  CA  ARG A  86      16.686 -13.663  11.390
+ATOM     87  CA  PRO A  87      15.926 -16.860   9.419
+ATOM     88  CA  LEU A  88      12.308 -15.907   9.406
+ATOM     89  CA  VAL A  89      12.948 -12.305   8.320
+ATOM     90  CA  ARG A  90      14.977 -13.427   5.340
+ATOM     91  CA  LYS A  91      12.361 -15.909   4.242
+ATOM     92  CA  ALA A  92       9.712 -13.238   4.608
+ATOM     93  CA  PHE A  93      11.703 -10.771   2.397
+ATOM     94  CA  GLU A  94      12.419 -13.423  -0.215
+ATOM     95  CA  LYS A  95       8.780 -14.243  -0.410
+ATOM     96  CA  THR A  96       7.811 -10.562  -0.475
+ATOM     97  CA  LEU A  97      10.197  -9.897  -3.322
+ATOM     98  CA  LYS A  98       8.875 -12.831  -5.206
+ATOM     99  CA  ASP A  99       5.203 -11.946  -4.665
+ATOM    100  CA  LEU A 100       5.588  -8.261  -5.269
+TER
+CONECT    1    2
+CONECT    2    3
+CONECT    3    4
+CONECT    4    5
+CONECT    5    6
+CONECT    6    7
+CONECT    7    8
+CONECT    8    9
+CONECT    9   10
+CONECT   10   11
+CONECT   11   12
+CONECT   12   13
+CONECT   13   14
+CONECT   14   15
+CONECT   15   16
+CONECT   16   17
+CONECT   17   18
+CONECT   18   19
+CONECT   19   20
+CONECT   20   21
+CONECT   21   22
+CONECT   22   23
+CONECT   23   24
+CONECT   24   25
+CONECT   25   26
+CONECT   26   27
+CONECT   27   28
+CONECT   28   29
+CONECT   29   30
+CONECT   30   31
+CONECT   31   32
+CONECT   32   33
+CONECT   33   34
+CONECT   34   35
+CONECT   35   36
+CONECT   36   37
+CONECT   37   38
+CONECT   38   39
+CONECT   39   40
+CONECT   40   41
+CONECT   41   42
+CONECT   42   43
+CONECT   43   44
+CONECT   44   45
+CONECT   45   46
+CONECT   46   47
+CONECT   47   48
+CONECT   48   49
+CONECT   49   50
+CONECT   50   51
+CONECT   51   52
+CONECT   52   53
+CONECT   53   54
+CONECT   54   55
+CONECT   55   56
+CONECT   56   57
+CONECT   57   58
+CONECT   58   59
+CONECT   59   60
+CONECT   60   61
+CONECT   61   62
+CONECT   62   63
+CONECT   63   64
+CONECT   64   65
+CONECT   65   66
+CONECT   66   67
+CONECT   67   68
+CONECT   68   69
+CONECT   69   70
+CONECT   70   71
+CONECT   71   72
+CONECT   72   73
+CONECT   73   74
+CONECT   74   75
+CONECT   75   76
+CONECT   76   77
+CONECT   77   78
+CONECT   78   79
+CONECT   79   80
+CONECT   80   81
+CONECT   81   82
+CONECT   82   83
+CONECT   83   84
+CONECT   84   85
+CONECT   85   86
+CONECT   86   87
+CONECT   87   88
+CONECT   88   89
+CONECT   89   90
+CONECT   90   91
+CONECT   91   92
+CONECT   92   93
+CONECT   93   94
+CONECT   94   95
+CONECT   95   96
+CONECT   96   97
+CONECT   97   98
+CONECT   98   99
+CONECT   99  100
+ATOM   5001  CA  MET B   1      -2.322  20.234  -0.009
+ATOM   5002  CA  ALA B   2       0.631  18.016  -0.323
+ATOM   5003  CA  THR B   3       0.140  14.797  -2.105
+ATOM   5004  CA  PHE B   4       3.420  13.172  -1.093
+ATOM   5005  CA  VAL B   5       6.133  13.406   1.459
+ATOM   5006  CA  GLU B   6       9.711  13.312   0.493
+ATOM   5007  CA  LEU B   7      11.680  10.883   2.467
+ATOM   5008  CA  SER B   8      15.422  11.094   3.549
+ATOM   5009  CA  THR B   9      16.203   8.914   0.519
+ATOM   5010  CA  LYS B  10      14.484  11.516  -1.711
+ATOM   5011  CA  ALA B  11      11.711   9.008  -2.453
+ATOM   5012  CA  LYS B  12       8.281  10.477  -2.742
+ATOM   5013  CA  MET B  13       5.875   8.656  -0.624
+ATOM   5014  CA  PRO B  14       2.170   9.305  -1.292
+ATOM   5015  CA  ILE B  15       0.323  10.234   1.787
+ATOM   5016  CA  VAL B  16      -2.855   8.414   0.940
+ATOM   5017  CA  GLY B  17      -2.480   4.695   0.436
+ATOM   5018  CA  LEU B  18      -4.652   1.665   0.050
+ATOM   5019  CA  GLY B  19      -4.578  -0.679   2.910
+ATOM   5020  CA  THR B  20      -5.332  -4.250   2.057
+ATOM   5021  CA  TRP B  21      -6.176  -5.098   5.664
+ATOM   5022  CA  ARG B  22      -9.023  -7.574   6.160
+ATOM   5023  CA  SER B  23      -9.883  -7.910   2.557
+ATOM   5024  CA  LEU B  24     -11.578 -10.992   1.540
+ATOM   5025  CA  LEU B  25      -9.727 -13.523  -0.445
+ATOM   5026  CA  GLY B  26     -10.164 -12.727  -4.055
+ATOM   5027  CA  LYS B  27     -11.141  -9.125  -3.457
+ATOM   5028  CA  VAL B  28      -7.609  -7.812  -2.836
+ATOM   5029  CA  LYS B  29      -6.578  -8.172  -6.477
+ATOM   5030  CA  GLU B  30      -9.656  -6.301  -7.719
+ATOM   5031  CA  ALA B  31      -9.312  -3.615  -5.004
+ATOM   5032  CA  VAL B  32      -5.668  -3.021  -5.969
+ATOM   5033  CA  LYS B  33      -6.633  -2.740  -9.688
+ATOM   5034  CA  VAL B  34      -9.367  -0.243  -8.945
+ATOM   5035  CA  ALA B  35      -6.980   1.737  -6.691
+ATOM   5036  CA  ILE B  36      -4.309   1.879  -9.406
+ATOM   5037  CA  ASP B  37      -6.977   2.910 -11.977
+ATOM   5038  CA  ALA B  38      -8.016   5.656  -9.570
+ATOM   5039  CA  GLU B  39      -4.371   6.895  -9.398
+ATOM   5040  CA  TYR B  40      -3.480   5.383  -5.996
+ATOM   5041  CA  ARG B  41       0.212   4.879  -5.871
+ATOM   5042  CA  HIS B  42       0.635   3.764  -2.348
+ATOM   5043  CA  ILE B  43      -0.248   0.154  -1.632
+ATOM   5044  CA  ASP B  44       0.066  -1.129   1.865
+ATOM   5045  CA  CYS B  45       0.008  -4.883   2.312
+ATOM   5046  CA  ALA B  46       1.102  -7.277   4.938
+ATOM   5047  CA  TYR B  47       2.395 -10.859   5.000
+ATOM   5048  CA  PHE B  48      -0.123 -12.148   7.570
+ATOM   5049  CA  TYR B  49      -3.168 -12.266   5.660
+ATOM   5050  CA  GLU B  50      -1.483 -13.719   2.615
+ATOM   5051  CA  ASN B  51      -2.658 -11.219   0.237
+ATOM   5052  CA  GLN B  52       0.811 -10.188  -1.116
+ATOM   5053  CA  HIS B  53       0.389 -12.578  -4.023
+ATOM   5054  CA  GLU B  54      -2.918 -10.914  -5.070
+ATOM   5055  CA  VAL B  55      -1.342  -7.453  -4.691
+ATOM   5056  CA  GLY B  56       1.564  -8.500  -6.945
+ATOM   5057  CA  GLU B  57      -0.817 -10.031  -9.523
+ATOM   5058  CA  ALA B  58      -2.863  -6.832  -9.617
+ATOM   5059  CA  ILE B  59       0.293  -4.711 -10.016
+ATOM   5060  CA  GLN B  60       1.641  -6.977 -12.828
+ATOM   5061  CA  GLU B  61      -1.646  -6.801 -14.695
+ATOM   5062  CA  LYS B  62      -1.701  -3.006 -14.445
+ATOM   5063  CA  ILE B  63       1.943  -2.824 -15.555
+ATOM   5064  CA  GLN B  64       1.070  -5.086 -18.562
+ATOM   5065  CA  GLU B  65      -1.802  -2.787 -19.422
+ATOM   5066  CA  LYS B  66       0.667   0.155 -19.234
+ATOM   5067  CA  ALA B  67      -1.549   1.756 -16.625
+ATOM   5068  CA  VAL B  68       1.354   2.193 -14.258
+ATOM   5069  CA  MET B  69       5.047   1.683 -14.016
+ATOM   5070  CA  ARG B  70       6.836  -0.051 -11.008
+ATOM   5071  CA  GLU B  71       8.789   3.168 -10.164
+ATOM   5072  CA  ASP B  72       5.426   5.004  -9.906
+ATOM   5073  CA  LEU B  73       4.258   2.770  -7.129
+ATOM   5074  CA  PHE B  74       5.102   2.820  -3.459
+ATOM   5075  CA  ILE B  75       4.621  -0.608  -1.933
+ATOM   5076  CA  VAL B  76       4.750  -1.106   1.821
+ATOM   5077  CA  SER B  77       4.656  -4.453   3.537
+ATOM   5078  CA  LYS B  78       5.129  -5.832   7.016
+ATOM   5079  CA  VAL B  79       7.309  -8.414   8.477
+ATOM   5080  CA  TRP B  80       5.516 -10.523  10.945
+ATOM   5081  CA  PRO B  81       6.855 -10.750  14.656
+ATOM   5082  CA  THR B  82       7.816 -14.492  14.250
+ATOM   5083  CA  PHE B  83      10.188 -13.500  11.422
+ATOM   5084  CA  PHE B  84      12.211 -10.812  13.273
+ATOM   5085  CA  GLU B  85      15.180 -13.039  13.711
+ATOM   5086  CA  ARG B  86      17.984 -12.078  11.367
+ATOM   5087  CA  PRO B  87      17.812 -15.391   9.211
+ATOM   5088  CA  LEU B  88      14.023 -15.188   8.922
+ATOM   5089  CA  VAL B  89      13.789 -11.438   8.070
+ATOM   5090  CA  ARG B  90      15.695 -12.031   4.809
+ATOM   5091  CA  LYS B  91      13.469 -15.031   3.906
+ATOM   5092  CA  ALA B  92      10.336 -13.000   4.645
+ATOM   5093  CA  PHE B  93      11.719 -10.094   2.641
+ATOM   5094  CA  GLU B  94      12.555 -12.336  -0.396
+ATOM   5095  CA  LYS B  95       9.125 -13.898  -0.319
+ATOM   5096  CA  THR B  96       7.621 -10.438  -0.320
+ATOM   5097  CA  LEU B  97       9.734  -9.398  -3.316
+ATOM   5098  CA  LYS B  98       8.711 -12.445  -5.328
+ATOM   5099  CA  ASP B  99       5.277 -11.492  -5.105
+ATOM   5100  CA  LEU B 100       5.867  -8.078  -6.613
+TER
+CONECT 5001 5002
+CONECT 5002 5003
+CONECT 5003 5004
+CONECT 5004 5005
+CONECT 5005 5006
+CONECT 5006 5007
+CONECT 5007 5008
+CONECT 5008 5009
+CONECT 5009 5010
+CONECT 5010 5011
+CONECT 5011 5012
+CONECT 5012 5013
+CONECT 5013 5014
+CONECT 5014 5015
+CONECT 5015 5016
+CONECT 5016 5017
+CONECT 5017 5018
+CONECT 5018 5019
+CONECT 5019 5020
+CONECT 5020 5021
+CONECT 5021 5022
+CONECT 5022 5023
+CONECT 5023 5024
+CONECT 5024 5025
+CONECT 5025 5026
+CONECT 5026 5027
+CONECT 5027 5028
+CONECT 5028 5029
+CONECT 5029 5030
+CONECT 5030 5031
+CONECT 5031 5032
+CONECT 5032 5033
+CONECT 5033 5034
+CONECT 5034 5035
+CONECT 5035 5036
+CONECT 5036 5037
+CONECT 5037 5038
+CONECT 5038 5039
+CONECT 5039 5040
+CONECT 5040 5041
+CONECT 5041 5042
+CONECT 5042 5043
+CONECT 5043 5044
+CONECT 5044 5045
+CONECT 5045 5046
+CONECT 5046 5047
+CONECT 5047 5048
+CONECT 5048 5049
+CONECT 5049 5050
+CONECT 5050 5051
+CONECT 5051 5052
+CONECT 5052 5053
+CONECT 5053 5054
+CONECT 5054 5055
+CONECT 5055 5056
+CONECT 5056 5057
+CONECT 5057 5058
+CONECT 5058 5059
+CONECT 5059 5060
+CONECT 5060 5061
+CONECT 5061 5062
+CONECT 5062 5063
+CONECT 5063 5064
+CONECT 5064 5065
+CONECT 5065 5066
+CONECT 5066 5067
+CONECT 5067 5068
+CONECT 5068 5069
+CONECT 5069 5070
+CONECT 5070 5071
+CONECT 5071 5072
+CONECT 5072 5073
+CONECT 5073 5074
+CONECT 5074 5075
+CONECT 5075 5076
+CONECT 5076 5077
+CONECT 5077 5078
+CONECT 5078 5079
+CONECT 5079 5080
+CONECT 5080 5081
+CONECT 5081 5082
+CONECT 5082 5083
+CONECT 5083 5084
+CONECT 5084 5085
+CONECT 5085 5086
+CONECT 5086 5087
+CONECT 5087 5088
+CONECT 5088 5089
+CONECT 5089 5090
+CONECT 5090 5091
+CONECT 5091 5092
+CONECT 5092 5093
+CONECT 5093 5094
+CONECT 5094 5095
+CONECT 5095 5096
+CONECT 5096 5097
+CONECT 5097 5098
+CONECT 5098 5099
+CONECT 5099 5100

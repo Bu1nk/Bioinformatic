@@ -1,0 +1,10 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795617629.451540    5627 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+GPU: Tesla T4
+Loading ESMFold v1 weights
+[W1125 14:42:28.674425443 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 52428800 bytes (free: 16580608, total: 15637086208).
+Some weights of EsmForProteinFolding were not initialized from the model checkpoint at biohub/esmfold_v1 and are newly initialized: ['esm.contact_head.regression.bias', 'esm.contact_head.regression.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+C-alpha atoms: 100
+pTM: 0.8196
+Mean C-alpha pLDDT: 0.87

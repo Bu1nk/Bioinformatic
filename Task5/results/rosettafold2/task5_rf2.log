@@ -1,0 +1,56 @@
+/content/RoseTTAFold2/network/SE3_network.py:78: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @torch.cuda.amp.autocast(enabled=False)
+compile RoseTTAFold2
+jobname: task5_rf2
+lengths: [100]
+getting unpaired MSA
+
+  0%|          | 0/150 [elapsed: 00:00 remaining: ?]
+SUBMIT:   0%|          | 0/150 [elapsed: 00:00 remaining: ?]
+PENDING:   0%|          | 0/150 [elapsed: 00:00 remaining: ?]Sleeping for 9s. Reason: PENDING
+
+RUNNING:   0%|          | 0/150 [elapsed: 00:09 remaining: ?]
+RUNNING:   6%|▌         | 9/150 [elapsed: 00:09 remaining: 02:29]Sleeping for 9s. Reason: RUNNING
+
+RUNNING:   6%|▌         | 9/150 [elapsed: 00:18 remaining: 02:29]
+RUNNING:  12%|█▏        | 18/150 [elapsed: 00:18 remaining: 02:17]Sleeping for 5s. Reason: RUNNING
+
+RUNNING:  12%|█▏        | 18/150 [elapsed: 00:24 remaining: 02:17]
+RUNNING:  15%|█▌        | 23/150 [elapsed: 00:24 remaining: 02:13]Sleeping for 7s. Reason: RUNNING
+
+RUNNING:  15%|█▌        | 23/150 [elapsed: 00:31 remaining: 02:13]
+RUNNING:  20%|██        | 30/150 [elapsed: 00:31 remaining: 02:05]Sleeping for 6s. Reason: RUNNING
+
+RUNNING:  20%|██        | 30/150 [elapsed: 00:37 remaining: 02:05]
+RUNNING:  24%|██▍       | 36/150 [elapsed: 00:37 remaining: 01:59]Sleeping for 10s. Reason: RUNNING
+
+RUNNING:  24%|██▍       | 36/150 [elapsed: 00:47 remaining: 01:59]
+RUNNING:  31%|███       | 46/150 [elapsed: 00:47 remaining: 01:47]Sleeping for 9s. Reason: RUNNING
+
+RUNNING:  31%|███       | 46/150 [elapsed: 00:57 remaining: 01:47]
+RUNNING:  37%|███▋      | 55/150 [elapsed: 00:57 remaining: 01:38]Sleeping for 8s. Reason: RUNNING
+
+RUNNING:  37%|███▋      | 55/150 [elapsed: 01:05 remaining: 01:38]
+RUNNING:  42%|████▏     | 63/150 [elapsed: 01:05 remaining: 01:30]Sleeping for 6s. Reason: RUNNING
+
+RUNNING:  42%|████▏     | 63/150 [elapsed: 01:11 remaining: 01:30]
+RUNNING:  46%|████▌     | 69/150 [elapsed: 01:11 remaining: 01:24]Sleeping for 10s. Reason: RUNNING
+
+COMPLETE:  46%|████▌     | 69/150 [elapsed: 01:22 remaining: 01:24]
+COMPLETE: 100%|██████████| 150/150 [elapsed: 01:22 remaining: 00:00]
+COMPLETE: 100%|██████████| 150/150 [elapsed: 01:23 remaining: 00:00]
+- 14:35:25.281 INFO: Input file = task5_rf2/msa/in_0.a3m
+
+- 14:35:25.281 INFO: Output file = task5_rf2/msa/out_0.a3m
+
+N=2048 L=100
+/content/RoseTTAFold2/network/predict.py:509: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(True):
+recycle 0 plddt 0.737 pae 6.898 rmsd 13.698
+recycle 1 plddt 0.758 pae 5.922 rmsd 0.387
+recycle 2 plddt 0.764 pae 5.441 rmsd 0.186
+recycle 3 plddt 0.786 pae 4.758 rmsd 0.115
+recycle 4 plddt 0.793 pae 4.516 rmsd 0.122
+recycle 5 plddt 0.802 pae 4.305 rmsd 0.100
+recycle 6 plddt 0.808 pae 4.121 rmsd 0.081
+runtime=13.96 vram=0.67
